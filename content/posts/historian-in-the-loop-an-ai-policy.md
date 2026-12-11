@@ -1,5 +1,5 @@
 ---
-title: "Being the Historian in the Loop:An AI Policy for Graduate Work in Digital History" 
+title: "Being the Historian in the Loop: An AI Policy for Graduate Work in Digital History" 
 date: 2026-12-11
 draft: false
 description: "As AI reshapes digital history, Clemson's digital history Ph.D. program has an AI policy that tries to draw the line between what can be handed to a machine and what must stay with the historian."
